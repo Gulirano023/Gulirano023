@@ -244,7 +244,7 @@ Cybersecurity • AI • Full Stack
 </a>
 
 <a href="https://t.me/ranee_m">
-<img src="https://img.shields.io/badge/Telegram-@Jmnzrvam23-229ED9?style=for-the-badge&logo=telegram&logoColor=white">
+<img src="https://img.shields.io/badge/Telegram-@ranee_m-229ED9?style=for-the-badge&logo=telegram&logoColor=white">
 </a>
 
 <a href="https://instagram.com/jmnzrva.r">
