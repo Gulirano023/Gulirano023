@@ -1,23 +1,24 @@
-
 <div align="center">
 
-<img width="85%" src="https://capsule-render.vercel.app/api?type=waving&color=0:355744,100:F4EBDD&height=90&section=header&text=GULIRA%27NO%20JUMANAZAROVA&fontSize=24&fontColor=F4EBDD&fontAlignY=40&desc=Frontend%20Developer%20%7C%20Tech%20Enthusiast&descSize=11&descAlignY=65"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:ff4fa3&height=180&section=header&text=GULIRA'NO%20JUMANAZAROVA&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=18"/>
 
 </div>
 
-<table width="85%" align="center">
+
+<table width="100%">
 <tr>
-<td width="24%" valign="top">
+
+<td width="25%" valign="top">
 
 <div align="center">
 
-<img src="https://github.com/GuliraNo023.png" width="90"/>
+<img src="https://github.com/GuliraNo023.png" width="120">
 
 ### Gulira'no
 
-**Frontend Developer**
+Frontend Developer
 
-Building ideas into reality. 🌱
+Turning ideas into real products through technology. 🚀
 
 </div>
 
@@ -25,208 +26,243 @@ Building ideas into reality. 🌱
 
 ### 🌐 Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-355744?style=flat-square)](https://jumanazarova.uz)
+🌍 [Portfolio](https://jumanazarova.uz)
 
-[![Telegram](https://img.shields.io/badge/Telegram-D65A45?style=flat-square)](https://t.me/ranee_m)
+💬 [Telegram](https://t.me/ranee_m)
 
-[![Instagram](https://img.shields.io/badge/Instagram-355744?style=flat-square)](https://instagram.com/jmnzrva.r)
+📸 [Instagram](https://instagram.com/jmnzrva.r)
 
 ---
 
 ### 📚 Learning
 
-- React
-- TypeScript
-- Python
-- SQL / MySQL
-- Cybersecurity
-- English / IELTS
+⚛️ React  
+🟦 TypeScript  
+🐍 Python  
+🗄 SQL / MySQL  
+🔐 Cybersecurity  
+🇬🇧 English / IELTS
 
 ---
 
 ### 💡 Interests
 
-- Programming
-- Startups
-- AI
-- Cybersecurity
-- Reading
-- Technology
+💻 Programming  
+🚀 Startups  
+🤖 AI  
+🔐 Cybersecurity  
+📚 Reading  
+🌱 Technology
 
 </td>
 
-<td width="76%" valign="top">
+<td width="75%" valign="top">
 
-<div align="center">
+# 👋 About Me
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=355744&height=65&text=DEVELOPER%20%7C%20CREATOR%20%7C%20LEARNER&fontSize=15&fontColor=F4EBDD"/>
-
-`Frontend` `React` `Python` `SQL` `Cybersecurity`
-
-</div>
-
----
-
-## ✦ About Me
-
-Hi! I'm **Gulira'no Jumanazarova**, a young developer passionate about technology, programming and building real-world digital products.
+Hi! I'm Gulira'no Jumanazarova, a young developer passionate about technology, programming and building real-world digital products.
 
 I enjoy turning ideas into projects and continuously improving my skills.
 
-Currently, I'm focusing on **Frontend Development, React, JavaScript, TypeScript, Python, SQL and Cybersecurity**.
+Currently, I'm focusing on Frontend Development, React, JavaScript, TypeScript, Python, SQL and Cybersecurity.
 
 My goal is to become a strong developer and create useful products that solve real problems.
 
 ---
 
-## 🛠 Tech Stack
+<div align="center">
 
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&perline=6" height="27"/>
-
-**Programming & Database**
-
-<img src="https://skillicons.dev/icons?i=python,mysql&perline=6" height="27"/>
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=6" height="27"/>
-
----
-
-## 🚀 Featured Projects
+## 🚀 Currently Working On
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+
+<td width="33%" align="center">
 
 ### 🌱 FARMly
 
-<img width="100%" src="https://placehold.co/360x85/355744/F4EBDD?text=FARMly"/>
+Smart farming platform.
 
-**Smart Farming Platform**
-
-A platform designed to help farmers manage farms and identify plant diseases.
-
-`AI` `Agriculture` `Web App`
-
-*Smart farming, simplified.*
+Smart farming, simplified.
 
 </td>
-<td width="50%" valign="top">
+
+<td width="33%" align="center">
 
 ### 🗣 SpeakUp
 
-<img width="100%" src="https://placehold.co/360x85/355744/F4EBDD?text=SpeakUp"/>
+English speaking practice platform.
 
-**English Speaking Platform**
-
-A platform for practicing English and improving speaking skills.
-
-`English` `AI` `Education`
-
-*Speak. Practice. Improve.*
+Speak. Practice. Improve.
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+
+<td width="33%" align="center">
 
 ### 🎯 TeenSkill
 
-<img width="100%" src="https://placehold.co/360x85/355744/F4EBDD?text=TeenSkill"/>
+Learn, build and prove skills.
 
-**Skills Development Platform**
-
-A platform where teenagers can learn, build projects and demonstrate their skills.
-
-`Education` `Portfolio` `Technology`
-
-*Learn → Build → Prove*
+Learn → Build → Prove
 
 </td>
-<td width="50%" valign="top">
 
-### 💻 Future Projects
-
-<img width="100%" src="https://placehold.co/360x85/355744/F4EBDD?text=Future+Projects"/>
-
-**Always Building**
-
-Exploring new technologies and turning creative ideas into useful digital products.
-
-`Development` `Innovation`
-
-*Ideas into reality.*
-
-</td>
 </tr>
 </table>
 
+</div>
+
 ---
+
+<div align="center">
+
+## 🛠 Tech Stack
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&perline=6" height="38">
+
+### Programming & Database
+
+<img src="https://skillicons.dev/icons?i=python,mysql&perline=6" height="38">
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=6" height="38">
+
+</div>
+
+---
+
+<div align="center">
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=GuliraNo023&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff4fa3&icon_color=ff4fa3&text_color=ffffff" width="48%">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=GuliraNo023&show_icons=true&hide_border=true&bg_color=355744&title_color=F4EBDD&icon_color=D65A45&text_color=F4EBDD"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuliraNo023&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff4fa3&text_color=ffffff" width="48%">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuliraNo023&layout=compact&hide_border=true&bg_color=355744&title_color=F4EBDD&text_color=F4EBDD"/>
+<br><br>
 
-<br/>
-
-<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=GuliraNo023&hide_border=true&background=355744&ring=D65A45&fire=D65A45&currStreakLabel=F4EBDD&sideLabels=F4EBDD&currStreakNum=F4EBDD&sideNums=F4EBDD&dates=F4EBDD"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=GuliraNo023&hide_border=true&background=0d1117&ring=ff4fa3&fire=ff4fa3&currStreakLabel=ff4fa3&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=aaaaaa" width="70%">
 
 </div>
 
 ---
 
+<div align="center">
+
 ## 🌷 My Development Journey
 
-| Stage | Focus |
-|:---:|---|
-| 🌱 01 | HTML • CSS • JavaScript |
-| 💻 02 | Websites • Apps • Startups |
-| 🚀 03 | React • Python • SQL |
-| 🔐 04 | Cybersecurity • AI • Full Stack |
+<table width="100%">
+<tr>
 
----
+<td align="center">
 
-## 🎯 My Goals
+### 🌱 01
 
-- 🚀 Build real-world products.
-- 💻 Become a strong full-stack developer.
-- 🔐 Grow my cybersecurity skills.
-- 🌱 Turn startup ideas into real products.
-- 🌍 Build technology that helps people.
-- 📚 Achieve a high IELTS score.
+Started Learning
 
----
+HTML • CSS • JavaScript
 
-## ✨ Fun Facts
+</td>
 
-- 💻 I genuinely enjoy building things.
-- 🚀 I like turning ideas into real projects.
-- 📚 I enjoy reading and learning new things.
-- 💡 I believe technology is most powerful when it solves real problems.
+<td align="center">
+
+### 💻 02
+
+Building Projects
+
+Websites • Apps • Startups
+
+</td>
+
+<td align="center">
+
+### 🚀 03
+
+Going Further
+
+React • Python • SQL
+
+</td>
+
+<td align="center">
+
+### 🔐 04
+
+Next Level
+
+Cybersecurity • AI • Full Stack
+
+</td>
+
+</tr>
+</table>
+
+</div>
 
 ---
 
 <div align="center">
 
-### 🌐 Connect With Me
+## 🎯 My Goals
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-355744?style=for-the-badge)](https://jumanazarova.uz)
-[![Telegram](https://img.shields.io/badge/Telegram-D65A45?style=for-the-badge)](https://t.me/ranee_m)
-[![Instagram](https://img.shields.io/badge/Instagram-355744?style=for-the-badge)](https://instagram.com/jmnzrva.r)
+🚀 Build real-world products  
+💻 Become a strong full-stack developer  
+🔐 Grow my cybersecurity skills  
+🌱 Turn startup ideas into real products  
+🌍 Build technology that helps people  
+📚 Achieve a high IELTS score
 
-### 🌿 Learn • Build • Create • Repeat
+</div>
 
-<img width="85%" src="https://capsule-render.vercel.app/api?type=waving&color=0:355744,100:F4EBDD&height=65&section=footer"/>
+---
+
+<div align="center">
+
+## ✨ Fun Facts
+
+💻 Coding is more than just my profession — I genuinely enjoy building things.
+
+🚀 I like turning ideas into real projects.
+
+📚 I enjoy reading and learning new things.
+
+💡 I believe technology is most powerful when it solves real problems.
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌐 Connect With Me
+
+<a href="https://jumanazarova.uz">
+<img src="https://img.shields.io/badge/Portfolio-jumanazarova.uz-ff4fa3?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
+<a href="https://t.me/ranee_m">
+<img src="https://img.shields.io/badge/Telegram-@ranee_m-229ED9?style=for-the-badge&logo=telegram&logoColor=white">
+</a>
+
+<a href="https://instagram.com/jmnzrva.r">
+<img src="https://img.shields.io/badge/Instagram-@jmnzrva.r-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+</a>
 
 </div>
 
 </td>
+
 </tr>
 </table>
+
+<div align="center">
+
+<br>
+
+### 🌸 Learn • Build • Create • Repeat 🌸
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4fa3,100:0d1117&height=120&section=footer">
+
+</div>
