@@ -28,7 +28,7 @@ Turning ideas into real products through technology. 🚀
 
 🌍 [Portfolio](https://jumanazarova.uz)
 
-💬 [Telegram](https://t.me/@ranee_m)
+💬 [Telegram](https://t.me/ranee_m)
 
 📸 [Instagram](https://instagram.com/jmnzrva.r)
 
@@ -243,7 +243,7 @@ Cybersecurity • AI • Full Stack
 <img src="https://img.shields.io/badge/Portfolio-jumanazarova.uz-ff4fa3?style=for-the-badge&logo=googlechrome&logoColor=white">
 </a>
 
-<a href="https://t.me/Jmnzrvam23">
+<a href="https://t.me/ranee_m">
 <img src="https://img.shields.io/badge/Telegram-@Jmnzrvam23-229ED9?style=for-the-badge&logo=telegram&logoColor=white">
 </a>
 
