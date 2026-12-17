@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img width="90%" src="https://capsule-render.vercel.app/api?type=waving&color=0:355744,100:F4EBDD&height=105&section=header&text=GULIRA%27NO%20JUMANAZAROVA&fontSize=27&fontColor=F4EBDD&animation=fadeIn&fontAlignY=40&desc=Frontend%20Developer%20%7C%20Tech%20Enthusiast&descSize=12&descAlignY=65"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:355744,100:F4EBDD&height=110&section=header&text=GULIRA%27NO%20JUMANAZAROVA&fontSize=27&fontColor=F4EBDD&animation=fadeIn&fontAlignY=40&desc=Frontend%20Developer%20%7C%20Tech%20Enthusiast&descSize=12&descAlignY=65"/>
 
 </div>
 
-<table width="90%" align="center">
+<table width="100%">
 <tr>
-<td width="26%" valign="top">
+<td width="23%" valign="top">
 
 <div align="center">
 
@@ -55,13 +55,11 @@ Building ideas into reality. 🌱
 
 </td>
 
-<td width="74%" valign="top">
+<td width="77%" valign="top">
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=355744&height=75&text=DEVELOPER%20%7C%20CREATOR%20%7C%20LEARNER&fontSize=17&fontColor=F4EBDD"/>
-
-<br/>
 
 `Frontend` `React` `Python` `SQL` `Cybersecurity`
 
@@ -85,15 +83,15 @@ My goal is to become a strong developer and create useful products that solve re
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&perline=6" height="30"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&perline=6" height="32"/>
 
 **Programming & Database**
 
-<img src="https://skillicons.dev/icons?i=python,mysql&perline=6" height="30"/>
+<img src="https://skillicons.dev/icons?i=python,mysql&perline=6" height="32"/>
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=6" height="30"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=6" height="32"/>
 
 ---
 
@@ -103,9 +101,13 @@ My goal is to become a strong developer and create useful products that solve re
 <tr>
 <td width="50%" valign="top">
 
+<div align="center">
+
 ### 🌱 FARMly
 
-<img width="100%" src="https://placehold.co/400x110/355744/F4EBDD?text=FARMly"/>
+<img width="100%" src="https://placehold.co/480x130/355744/F4EBDD?text=FARMly"/>
+
+</div>
 
 **Smart Farming Platform**
 
@@ -118,9 +120,13 @@ A platform designed to help farmers manage farms and identify plant diseases.
 </td>
 <td width="50%" valign="top">
 
+<div align="center">
+
 ### 🗣 SpeakUp
 
-<img width="100%" src="https://placehold.co/400x110/355744/F4EBDD?text=SpeakUp"/>
+<img width="100%" src="https://placehold.co/480x130/355744/F4EBDD?text=SpeakUp"/>
+
+</div>
 
 **English Speaking Platform**
 
@@ -135,9 +141,13 @@ A platform for practicing English and improving speaking skills.
 <tr>
 <td width="50%" valign="top">
 
+<div align="center">
+
 ### 🎯 TeenSkill
 
-<img width="100%" src="https://placehold.co/400x110/355744/F4EBDD?text=TeenSkill"/>
+<img width="100%" src="https://placehold.co/480x130/355744/F4EBDD?text=TeenSkill"/>
+
+</div>
 
 **Skills Development Platform**
 
@@ -150,9 +160,13 @@ A platform where teenagers can learn, build projects and demonstrate their skill
 </td>
 <td width="50%" valign="top">
 
+<div align="center">
+
 ### 💻 Future Projects
 
-<img width="100%" src="https://placehold.co/400x110/355744/F4EBDD?text=Future+Projects"/>
+<img width="100%" src="https://placehold.co/480x130/355744/F4EBDD?text=Future+Projects"/>
+
+</div>
 
 **Always Building**
 
@@ -172,13 +186,15 @@ Exploring new technologies and turning creative ideas into useful digital produc
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=GuliraNo023&show_icons=true&hide_border=true&bg_color=355744&title_color=F4EBDD&icon_color=D65A45&text_color=F4EBDD"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuliraNo023&layout=compact&hide_border=true&bg_color=355744&title_color=F4EBDD&text_color=F4EBDD"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=GuliraNo023&show_icons=true&hide_border=true&bg_color=355744&title_color=F4EBDD&icon_color=D65A45&text_color=F4EBDD&rank_icon=github"/>
 
 <br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=GuliraNo023&hide_border=true&background=355744&ring=D65A45&fire=D65A45&currStreakLabel=F4EBDD&sideLabels=F4EBDD&currStreakNum=F4EBDD&sideNums=F4EBDD&dates=F4EBDD"/>
+<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuliraNo023&layout=compact&hide_border=true&bg_color=355744&title_color=F4EBDD&text_color=F4EBDD"/>
+
+<br/>
+
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=GuliraNo023&hide_border=true&background=355744&ring=D65A45&fire=D65A45&currStreakLabel=F4EBDD&sideLabels=F4EBDD&currStreakNum=F4EBDD&sideNums=F4EBDD&dates=F4EBDD"/>
 
 </div>
 
@@ -186,12 +202,33 @@ Exploring new technologies and turning creative ideas into useful digital produc
 
 ## 🌷 My Development Journey
 
-| Stage | Focus |
-|:---:|---|
-| 🌱 01 | HTML • CSS • JavaScript |
-| 💻 02 | Websites • Apps • Startups |
-| 🚀 03 | React • Python • SQL |
-| 🔐 04 | Cybersecurity • AI • Full Stack |
+<table width="100%">
+<tr>
+<th align="center">Stage</th>
+<th align="center">Focus</th>
+<th align="center">Technologies</th>
+</tr>
+<tr>
+<td align="center">🌱 01</td>
+<td>Started Learning</td>
+<td>HTML • CSS • JavaScript</td>
+</tr>
+<tr>
+<td align="center">💻 02</td>
+<td>Building Projects</td>
+<td>Websites • Apps • Startups</td>
+</tr>
+<tr>
+<td align="center">🚀 03</td>
+<td>Going Further</td>
+<td>React • Python • SQL</td>
+</tr>
+<tr>
+<td align="center">🔐 04</td>
+<td>Next Level</td>
+<td>Cybersecurity • AI • Full Stack</td>
+</tr>
+</table>
 
 ---
 
@@ -229,7 +266,7 @@ Exploring new technologies and turning creative ideas into useful digital produc
 
 ### 🌿 Learn • Build • Create • Repeat
 
-<img width="90%" src="https://capsule-render.vercel.app/api?type=waving&color=0:355744,100:F4EBDD&height=75&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:355744,100:F4EBDD&height=85&section=footer"/>
 
 </div>
 
