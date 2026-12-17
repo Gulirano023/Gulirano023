@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:604B3B,100:F3E5D8&height=110&section=header&text=GULIRA%27NO%20JUMANAZAROVA&fontSize=27&fontColor=604B3B&animation=fadeIn&fontAlignY=40&desc=Frontend%20Developer%20%7C%20Tech%20Enthusiast&descSize=12&descAlignY=65"/>
+<img width="90%" src="https://capsule-render.vercel.app/api?type=waving&color=0:355744,100:F4EBDD&height=105&section=header&text=GULIRA%27NO%20JUMANAZAROVA&fontSize=27&fontColor=F4EBDD&animation=fadeIn&fontAlignY=40&desc=Frontend%20Developer%20%7C%20Tech%20Enthusiast&descSize=12&descAlignY=65"/>
 
 </div>
 
-<table width="100%">
+<table width="90%" align="center">
 <tr>
-<td width="25%" valign="top">
+<td width="26%" valign="top">
 
 <div align="center">
 
@@ -17,7 +17,7 @@
 
 **Frontend Developer**
 
-Turning ideas into real products. 🚀
+Building ideas into reality. 🌱
 
 </div>
 
@@ -25,11 +25,11 @@ Turning ideas into real products. 🚀
 
 ### 🌐 Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-604B3B?style=flat-square)](https://jumanazarova.uz)
+[![Portfolio](https://img.shields.io/badge/Portfolio-355744?style=flat-square)](https://jumanazarova.uz)
 
-[![Telegram](https://img.shields.io/badge/Telegram-4166AC?style=flat-square)](https://t.me/ranee_m)
+[![Telegram](https://img.shields.io/badge/Telegram-D65A45?style=flat-square)](https://t.me/ranee_m)
 
-[![Instagram](https://img.shields.io/badge/Instagram-604B3B?style=flat-square)](https://instagram.com/jmnzrva.r)
+[![Instagram](https://img.shields.io/badge/Instagram-355744?style=flat-square)](https://instagram.com/jmnzrva.r)
 
 ---
 
@@ -55,11 +55,13 @@ Turning ideas into real products. 🚀
 
 </td>
 
-<td width="75%" valign="top">
+<td width="74%" valign="top">
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=604B3B&height=85&section=header&text=GULIRA%27NO&fontSize=29&fontColor=F3E5D8&fontAlignY=40&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20LEARNER&descSize=10&descAlignY=70"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=355744&height=75&text=DEVELOPER%20%7C%20CREATOR%20%7C%20LEARNER&fontSize=17&fontColor=F4EBDD"/>
+
+<br/>
 
 `Frontend` `React` `Python` `SQL` `Cybersecurity`
 
@@ -103,6 +105,8 @@ My goal is to become a strong developer and create useful products that solve re
 
 ### 🌱 FARMly
 
+<img width="100%" src="https://placehold.co/400x110/355744/F4EBDD?text=FARMly"/>
+
 **Smart Farming Platform**
 
 A platform designed to help farmers manage farms and identify plant diseases.
@@ -115,6 +119,8 @@ A platform designed to help farmers manage farms and identify plant diseases.
 <td width="50%" valign="top">
 
 ### 🗣 SpeakUp
+
+<img width="100%" src="https://placehold.co/400x110/355744/F4EBDD?text=SpeakUp"/>
 
 **English Speaking Platform**
 
@@ -131,9 +137,11 @@ A platform for practicing English and improving speaking skills.
 
 ### 🎯 TeenSkill
 
+<img width="100%" src="https://placehold.co/400x110/355744/F4EBDD?text=TeenSkill"/>
+
 **Skills Development Platform**
 
-Learn, build projects and demonstrate skills.
+A platform where teenagers can learn, build projects and demonstrate their skills.
 
 `Education` `Portfolio` `Technology`
 
@@ -144,9 +152,11 @@ Learn, build projects and demonstrate skills.
 
 ### 💻 Future Projects
 
+<img width="100%" src="https://placehold.co/400x110/355744/F4EBDD?text=Future+Projects"/>
+
 **Always Building**
 
-Exploring new technologies and turning ideas into useful products.
+Exploring new technologies and turning creative ideas into useful digital products.
 
 `Development` `Innovation`
 
@@ -162,13 +172,13 @@ Exploring new technologies and turning ideas into useful products.
 
 <div align="center">
 
-<img width="46%" src="https://github-readme-stats.vercel.app/api?username=GuliraNo023&show_icons=true&hide_border=true&bg_color=604B3B&title_color=F3E5D8&icon_color=4166AC&text_color=F3E5D8"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=GuliraNo023&show_icons=true&hide_border=true&bg_color=355744&title_color=F4EBDD&icon_color=D65A45&text_color=F4EBDD"/>
 
-<img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuliraNo023&layout=compact&hide_border=true&bg_color=604B3B&title_color=F3E5D8&text_color=F3E5D8"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuliraNo023&layout=compact&hide_border=true&bg_color=355744&title_color=F4EBDD&text_color=F4EBDD"/>
 
 <br/>
 
-<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=GuliraNo023&hide_border=true&background=604B3B&ring=4166AC&fire=4166AC&currStreakLabel=F3E5D8&sideLabels=F3E5D8&currStreakNum=F3E5D8&sideNums=F3E5D8&dates=F3E5D8"/>
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=GuliraNo023&hide_border=true&background=355744&ring=D65A45&fire=D65A45&currStreakLabel=F4EBDD&sideLabels=F4EBDD&currStreakNum=F4EBDD&sideNums=F4EBDD&dates=F4EBDD"/>
 
 </div>
 
@@ -207,17 +217,19 @@ Exploring new technologies and turning ideas into useful products.
 
 <div align="center">
 
-### 🌐 Connect With Me
+## 🌐 Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-604B3B?style=for-the-badge&logo=googlechrome&logoColor=F3E5D8)](https://jumanazarova.uz)
-[![Telegram](https://img.shields.io/badge/Telegram-4166AC?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ranee_m)
-[![Instagram](https://img.shields.io/badge/Instagram-604B3B?style=for-the-badge&logo=instagram&logoColor=F3E5D8)](https://instagram.com/jmnzrva.r)
+[![Portfolio](https://img.shields.io/badge/Portfolio-355744?style=for-the-badge&logo=googlechrome&logoColor=F4EBDD)](https://jumanazarova.uz)
+
+[![Telegram](https://img.shields.io/badge/Telegram-D65A45?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ranee_m)
+
+[![Instagram](https://img.shields.io/badge/Instagram-355744?style=for-the-badge&logo=instagram&logoColor=F4EBDD)](https://instagram.com/jmnzrva.r)
 
 <br/>
 
-**🌸 Learn • Build • Create • Repeat 🌸**
+### 🌿 Learn • Build • Create • Repeat
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:604B3B,100:F3E5D8&height=75&section=footer"/>
+<img width="90%" src="https://capsule-render.vercel.app/api?type=waving&color=0:355744,100:F4EBDD&height=75&section=footer"/>
 
 </div>
 
