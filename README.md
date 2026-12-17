@@ -1,66 +1,269 @@
-Redesign my GitHub Profile README.md into a beautiful, premium portfolio inspired by the first reference image.
 
-GitHub: https://github.com/Gulirano023
+<div align="center">
 
-IMPORTANT:
-I want the actual finished portfolio to appear when someone opens my GitHub profile. Do not put instructions or prompts inside README.md. Create the real design directly in README.md.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:604B3B,100:F3E5D8&height=180&section=header&text=GULIRA%27NO%20JUMANAZAROVA&fontSize=38&fontColor=604B3B&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=18"/>
 
-### DESIGN STYLE
-Reproduce the visual identity of the reference image:
+</div>
 
-- Deep burgundy: #4A0710
-- Wine red: #720D1B
-- Crimson: #A6192E
-- Black: #160609
-- Cream white: #FFF1E8
-- Soft pink: #D9A0A6
+<table width="100%">
+<tr>
 
-Burgundy and crimson must dominate the design.
+<td width="25%" valign="top">
 
-### HERO SECTION
-- Large elegant PORTFOLIO heading.
-- My name: Gulira'no Jumanazarova.
-- Frontend Developer.
-- UX/UI | WEB | REACT | JAVASCRIPT.
-- Elegant typography.
-- Abstract decorative shapes and subtle geometric graphics.
-- No personal photographs, no human portraits, no avatar.
+<div align="center">
 
-### PAGE LAYOUT
+<img src="https://github.com/GuliraNo023.png" width="120">
 
-1. Hero — large editorial portfolio header.
-2. About Me — stylish introduction.
-3. Skills — elegant technology showcase.
-4. Featured Projects — FARMly, SpeakUp, TeenSkill and other existing projects.
-5. My Works — attractive project preview gallery.
-6. My Journey — visual timeline.
-7. GitHub Statistics — matching burgundy aesthetic.
-8. Contact — social links and contact information.
+### Gulira'no
 
-### VISUAL DESIGN
-- Make it look like a professionally designed graphic portfolio.
-- Use custom SVG graphics and banners.
-- Use burgundy backgrounds in SVG images.
-- Use large editorial typography.
-- Use elegant section dividers.
-- Create beautiful project preview compositions.
-- Use decorative circles, lines, gradients and abstract shapes.
-- Avoid generic GitHub profile templates.
-- No green or blue color themes.
-- No portrait or profile photo.
+**Frontend Developer**
 
-### IMPORTANT
-- Preserve my actual existing personal information.
-- Preserve existing project names, descriptions and links.
-- Do not invent skills or achievements.
-- Use my existing GitHub repository information.
-- Only redesign the presentation.
-- Use GitHub-compatible Markdown, HTML and SVG.
-- Do not create a separate website.
-- Make the result visually rich and organized.
+Turning ideas into real products through technology. 🚀
 
-FINAL RESULT:
+</div>
 
-When someone visits https://github.com/Gulirano023, they should immediately see a premium burgundy editorial portfolio that resembles the provided reference image, without any personal photograph.
+---
 
-Create and save the completed README.md, not a written design proposal.
+### 🌐 Connect
+
+🌍 [Portfolio](https://jumanazarova.uz)
+
+💬 [Telegram](https://t.me/ranee_m)
+
+📸 [Instagram](https://instagram.com/jmnzrva.r)
+
+---
+
+### 📚 Learning
+
+⚛️ React  
+🟦 TypeScript  
+🐍 Python  
+🗄 SQL / MySQL  
+🔐 Cybersecurity  
+🇬🇧 English / IELTS
+
+---
+
+### 💡 Interests
+
+💻 Programming  
+🚀 Startups  
+🤖 AI  
+🔐 Cybersecurity  
+📚 Reading  
+🌱 Technology
+
+</td>
+
+<td width="75%" valign="top">
+
+# 👋 About Me
+
+Hi! I'm **Gulira'no Jumanazarova**, a young developer passionate about technology, programming and building real-world digital products.
+
+I enjoy turning ideas into projects and continuously improving my skills.
+
+Currently, I'm focusing on **Frontend Development, React, JavaScript, TypeScript, Python, SQL and Cybersecurity**.
+
+My goal is to become a strong developer and create useful products that solve real problems.
+
+---
+
+<div align="center">
+
+## 🚀 Currently Working On
+
+<table width="100%">
+<tr>
+
+<td width="33%" align="center">
+
+### 🌱 FARMly
+
+Smart farming platform.
+
+**Smart farming, simplified.**
+
+</td>
+
+<td width="33%" align="center">
+
+### 🗣 SpeakUp
+
+English speaking practice platform.
+
+**Speak. Practice. Improve.**
+
+</td>
+
+<td width="33%" align="center">
+
+### 🎯 TeenSkill
+
+Learn, build and prove skills.
+
+**Learn → Build → Prove**
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🛠 Tech Stack
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&perline=6" height="38">
+
+### Programming & Database
+
+<img src="https://skillicons.dev/icons?i=python,mysql&perline=6" height="38">
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&perline=6" height="38">
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 GitHub Analytics
+
+<img src="https://github-readme-stats.vercel.app/api?username=GuliraNo023&show_icons=true&hide_border=true&bg_color=604B3B&title_color=F3E5D8&icon_color=4166AC&text_color=F3E5D8" width="48%">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuliraNo023&layout=compact&hide_border=true&bg_color=604B3B&title_color=F3E5D8&text_color=F3E5D8" width="48%">
+
+<br><br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=GuliraNo023&hide_border=true&background=604B3B&ring=4166AC&fire=4166AC&currStreakLabel=F3E5D8&sideLabels=F3E5D8&currStreakNum=F3E5D8&sideNums=F3E5D8&dates=F3E5D8" width="70%">
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌷 My Development Journey
+
+<table width="100%">
+<tr>
+
+<td align="center">
+
+### 🌱 01
+
+**Started Learning**
+
+HTML • CSS • JavaScript
+
+</td>
+
+<td align="center">
+
+### 💻 02
+
+**Building Projects**
+
+Websites • Apps • Startups
+
+</td>
+
+<td align="center">
+
+### 🚀 03
+
+**Going Further**
+
+React • Python • SQL
+
+</td>
+
+<td align="center">
+
+### 🔐 04
+
+**Next Level**
+
+Cybersecurity • AI • Full Stack
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🎯 My Goals
+
+🚀 Build real-world products  
+💻 Become a strong full-stack developer  
+🔐 Grow my cybersecurity skills  
+🌱 Turn startup ideas into real products  
+🌍 Build technology that helps people  
+📚 Achieve a high IELTS score
+
+</div>
+
+---
+
+<div align="center">
+
+## ✨ Fun Facts
+
+💻 Coding is more than just my profession — I genuinely enjoy building things.
+
+🚀 I like turning ideas into real projects.
+
+📚 I enjoy reading and learning new things.
+
+💡 I believe technology is most powerful when it solves real problems.
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌐 Connect With Me
+
+<a href="https://jumanazarova.uz">
+<img src="https://img.shields.io/badge/Portfolio-jumanazarova.uz-604B3B?style=for-the-badge&logo=googlechrome&logoColor=F3E5D8">
+</a>
+
+<a href="https://t.me/ranee_m">
+<img src="https://img.shields.io/badge/Telegram-@ranee_m-4166AC?style=for-the-badge&logo=telegram&logoColor=white">
+</a>
+
+<a href="https://instagram.com/jmnzrva.r">
+<img src="https://img.shields.io/badge/Instagram-@jmnzrva.r-604B3B?style=for-the-badge&logo=instagram&logoColor=F3E5D8">
+</a>
+
+</div>
+
+</td>
+
+</tr>
+</table>
+
+<div align="center">
+
+<br>
+
+### 🌸 Learn • Build • Create • Repeat 🌸
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:604B3B,100:F3E5D8&height=120&section=footer">
+
+</div>
