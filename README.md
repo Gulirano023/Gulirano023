@@ -28,7 +28,7 @@ Turning ideas into real products through technology. 🚀
 
 🌍 [Portfolio](https://jumanazarova.uz)
 
-💬 [Telegram](https://t.me/Jmnzrvam23)
+💬 [Telegram](https://t.me/ranee_m)
 
 📸 [Instagram](https://instagram.com/jmnzrva.r)
 
